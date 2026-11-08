@@ -3360,3 +3360,11 @@ msgstr ""
 msgctxt "#35050"
 msgid "Plex is temporarily limiting Watchlist requests. Try again in {} seconds."
 msgstr ""
+
+msgctxt "#35900"
+msgid "Allow external open/play requests"
+msgstr ""
+
+msgctxt "#35901"
+msgid "Lets other apps (e.g. home automation via Kodi JSON-RPC) open or play a Plex item by its ratingKey on the selected server."
+msgstr ""
